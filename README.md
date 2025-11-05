@@ -10,7 +10,7 @@
 ---
 
 ## 📘 Sobre o Projeto
-Este projeto foi desenvolvido como parte de um desafio proposto pelo **Banco Global Trust**, simulando um cenário real de detecção de fraudes em transações de cartão de crédito.
+Este projeto foi desenvolvido como parte de um desafio proposto pelo **Banco Global Trust** e EBAC, simulando um cenário real de detecção de fraudes em transações de cartão de crédito.
 
 Durante dois dias de setembro de 2023, foram processadas **284.807 transações**, das quais **492 (0,172%)** foram identificadas como fraudulentas.  
 O objetivo foi construir um modelo **eficiente e explicável** de **Machine Learning**, capaz de detectar fraudes com alta sensibilidade (*recall*) e baixo custo operacional, preservando a experiência do cliente.
@@ -129,20 +129,11 @@ display(result[['Amount','Time','fraud_proba','fraud_pred']])
 
 ---
 
-## 🚀 Próximos Passos
-
-1. Monitoramento de *drift* de dados.
-2. Re-treinamento trimestral com novas transações.
-3. Implementação de modelo *ensemble* (RF + XGBoost).
-4. Deploy via API Flask ou FastAPI.
-5. Dashboard antifraude em **Streamlit** ou **Power BI**.
-
----
 
 ## 👨‍💻 Autor
 
-**Carlos Almeida (Equipe de Análise de Dados — Banco Global Trust)**
-📧 Contato fictício: `dados@globaltrust.ai`
+**Lucas Gabriel Ferreira Gomes**
+📧 Contato: `lucasgabrielferreiragomes10@gmail.com`
 📅 Desenvolvido em **Novembro de 2025**
 
 ---
@@ -155,15 +146,4 @@ Sinta-se à vontade para usar, estudar e adaptar este código para fins educacio
 ---
 
 > *“Ciência de Dados não é apenas prever o futuro — é proteger o presente.”*
-> — *Equipe de Data Science, Banco Global Trust*
 
-```
-
----
-
-💡 **Sugestão de nome de repositório:**  
-> `credit-card-fraud-detection-gt`
-
-Posso agora gerar o **banner visual (imagem para o topo do README)** no estilo corporativo — com o logotipo do *Banco Global Trust*, um fundo tecnológico e o título “Credit Card Fraud Detection System”?  
-Posso criá-lo para você agora?
-```
